@@ -1,38 +1,36 @@
-<h2> Hey there! I'm Carlos.</h2>
+## Carlos David Sánchez Moreno
 
-<h3> 👨🏻‍💻 &nbsp;About Me </h3>
+**Senior Backend Engineer** · Chihuahua, MX · [LinkedIn](https://www.linkedin.com/in/carlosdsanchezmoreno/)
 
-I'm a software developer with a couple years of experience building projects for all kind of companies, since small ones to international enterprises with hundreds of employees.
+Backend engineer with 7+ years building distributed systems. I work mostly in Python, TypeScript and Rust.
+For the past two years I've shipped HIPAA- and GDPR-regulated features on a US healthcare platform serving millions of users.
+Before that I spent years deep in Mexican tax and accounting systems, from fiscal data pipelines to tax certificate issuance at national scale.
 
-- 🤓 &nbsp; Always learning more about technology and variety stuff.
-- 🧐 &nbsp; If you need some help don't be afraid to reach me, I really enjoy teaching.
-- 📖 &nbsp; Love reading.
-- ♟ &nbsp; Casual Chess Player.
+### Now
 
-<h3> 🛠 &nbsp;Tech Stack</h3>
+**Headspace**, Sr. Backend Engineer, Care Experience (2024 to present)
 
-```javascript
-const techStack = {
-   code: [Python, Javascript, HTML, CSS],
-   technologies: {
-      frontEnd: {
-         js: ["React", "VueJS", "AngularJS", "AlpineJS"],
-         css: ["Materialize", "Bootstrap"]
-      },
-      backEnd: {
-         python: ["Django"],
-         js: ["Node", "Express"],
-      },
-      databases: ["MySQL", "PostgreSQL"],
-      workflow: ["Docker", "Docker Compose", "Linux", "GitHub"],
-      management: ["Agile", "Scrum", "Notion", "YouTrack", "Trello"]
-   }
-};
-```
+- Own the path from care eligibility to session start for hundreds of thousands of B2B users and millions of D2C users.
+- Build eligibility and intake flows for major enterprise and government partnerships.
+- Member of the internal AI engineering group whose practices became company-wide policy. I work daily with Claude Code, Cursor, custom skills, plugins and MCP servers.
+- Contribute to the cross-team forum that sets backend architecture standards.
 
-<br />
+### Before
 
-<a href="https://github.com/AVS1508">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=carlosforcss&theme=buefy&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosforcss&theme=buefy&layout=compact" />
-</a>
+- **Heru** (2021 to 2024): fintech backend serving 50k+ concurrent users on AWS. Built fiscal data crawlers and pipelines, and a tax certificate system used by one of LATAM's largest delivery companies. Owned backend hiring.
+- **Sursoom** (2021): custom Odoo ERP implementations, end to end.
+- **ISN Studio** (2019 to 2021): web platforms for aerospace, manufacturing and logistics clients. Mentored junior developers.
+
+### Stack
+
+| | |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, Rust, Bash |
+| **Backend** | Django, FastAPI, Flask, NestJS, Celery, gRPC |
+| **Data and messaging** | PostgreSQL, MongoDB, RabbitMQ, SQS, ELT pipelines |
+| **Infrastructure** | AWS (EKS, Lambda, RDS, S3, SQS), Terraform, Kubernetes, Docker, CI/CD, observability |
+| **Architecture** | Microservices, event-driven design, server-driven UI |
+
+### Outside work
+
+Spanish (native), English (fluent), and learning Mandarin (HSK1).
