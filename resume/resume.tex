@@ -1,0 +1,126 @@
+% Carlos David Sanchez Moreno - Resume
+% Compile with XeLaTeX (e.g. `tectonic resume.tex` or `xelatex resume.tex`).
+\documentclass[10pt]{article}
+
+\usepackage[letterpaper,top=0in,bottom=0.2in,left=0.55in,right=0.55in]{geometry}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{paracol}
+
+% ---------- Fonts ----------
+\setmainfont{Inter}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-SemiBold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-SemiBoldItalic,
+  Extension      = .otf,
+]
+\newfontfamily\lightfont{Inter}[UprightFont=*-Light, ItalicFont=*-LightItalic, Extension=.otf]
+\newfontfamily\headingfont{OpenSans}[UprightFont=*-Bold, Extension=.ttf]
+\setCJKmainfont{FandolHei-Regular.otf}
+
+% ---------- Colors ----------
+\definecolor{band}{HTML}{F3EFEC}
+\definecolor{ink}{HTML}{1F1F1F}
+\definecolor{linkedin}{HTML}{0A66C2}
+\color{ink}
+
+% ---------- Layout ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.1}
+\frenchspacing
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% ---------- Commands ----------
+\newcommand{\job}[2]{%
+  \vspace{4pt}%
+  {\hspace*{4pt}\fontsize{12}{14}\selectfont\bfseries #1}\\[1pt]
+  {\hspace*{4pt}\fontsize{9.5}{11}\selectfont\bfseries #2}\par\vspace{2pt}%
+}
+\newcommand{\bul}{\par\fontsize{9}{12.2}\selectfont\textbullet\ }
+
+\newcommand{\bottomheading}[1]{{\lightfont\fontsize{17}{19}\selectfont #1}\par\vspace{1pt}}
+
+\begin{document}
+
+% ---------- Header band ----------
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[band] ([xshift=0.45in,yshift=-0.25in]current page.north west)
+    rectangle ([xshift=-0.15in,yshift=-1.25in]current page.north east);
+\end{tikzpicture}
+
+\vspace*{0.33in}
+{\lightfont\fontsize{30}{34}\selectfont CARLOS DAVID SANCHEZ MORENO}\par
+\vspace{2pt}
+{\lightfont\itshape\fontsize{15}{18}\selectfont\addfontfeature{LetterSpace=10}SR BACKEND ENGINEER}\par
+\vspace{18pt}
+
+% ---------- Contact ----------
+{\fontsize{9}{11}\selectfont\bfseries
+\href{https://github.com/carlosforcss}{\faGithub\ @carlosforcss}\hfill
+\href{https://www.linkedin.com/in/carlosdsanchezmoreno/}{{\color{linkedin}\faLinkedin}\ /in/carlosdsanchezmoreno/}\hfill
+\href{mailto:carlos.david.sanchez.moreno@gmail.com}{\faEnvelope[regular]\ carlos.david.sanchez.moreno@gmail.com}\hfill
+\faMapMarker*\ Chihuahua, MX\par}
+\vspace{4pt}
+
+% ---------- Summary ----------
+{\fontsize{9}{12.2}\selectfont
+Sr. Backend Engineer with 7+ years in distributed systems. Primary languages: Python, TypeScript, JavaScript, and Rust. Three years delivering HIPAA and GDPR regulated features on a US healthcare platform serving millions of users. Deep expertise in Mexican tax and accounting, from fiscal data pipelines to tax certificate issuance at national scale.\par}
+\vspace{6pt}
+
+% ---------- Experience ----------
+{\headingfont\fontsize{21}{24}\selectfont Experience}\par
+
+\job{Headspace - Sr. Backend Engineer}{February 2024 - Present}
+\bul Care Experience team. Own the path from care service eligibility to session start, for hundreds of thousands of B2B users and millions of D2C users.
+\bul Adapted eligibility and intake flows for major partnerships, including Cigna, Amazon, and the CMS ACCESS Model. Extended access to millions of US members.
+\bul Redesigned the care quality evaluation systems, rebuilt the EAP experience for international members, and helped open direct-to-consumer care access in the US.
+\bul Build features from product design to deployment, under HIPAA, GDPR, state, and enterprise customer compliance requirements. (Python, Django, TypeScript, PostgreSQL, AWS, Terraform, RabbitMQ, SQS, server-driven UI)
+\bul Investigate and resolve production incidents in mental health care services, with a focus on safe deployments and UX stability under continuous delivery.
+\bul Member of the internal AI engineering study group, whose practices have become company-wide policy. Daily work with Claude Code, Cursor, custom skills, plugins, and MCP servers.
+\bul Contribute to a cross-team forum that defines backend architecture standards and platform-wide improvements.\par
+
+\job{Heru - Backend Engineer}{November 2021 - February 2024}
+\bul Designed, developed, and released features in a production environment with more than 50,000 concurrent users, using Flask, FastAPI, Falcon, and NestJS.
+\bul Implemented cloud solutions with AWS, including EKS, S3, CloudFront, Lambda, API Gateway, RDS, SQS, Route53, and load balancers, to deliver a scalable, resilient, and reliable product.
+\bul Built web crawlers and pipelines to extract fiscal data for our users. Our computing and modeling modules depend on this data.
+\bul Developed and maintained a tax certificate issuance system used by one of the largest delivery companies in Latin America, with more than 100,000 associates.
+\bul Owned backend hiring from start to end: candidate screening, technical interviews, and the design and evaluation of take-home challenges. Every hire carried heavy weight on a small startup team.\par
+
+\job{Sursoom - Backend Engineer}{March 2021 - November 2021}
+\bul Built custom Odoo ERP implementations for small businesses, and owned the requirements, development, deployment, and support. Python, JavaScript, PostgreSQL, Docker, Linux, AWS.\par
+
+\job{ISN Studio - Backend Engineer}{January 2019 - March 2021}
+\bul Delivered end-to-end web solutions for aerospace, manufacturing, and logistics clients, from product planning to client delivery and maintenance, with a heavy focus on accounting and Mexican tax compliance. Also mentored junior developers. Python, JavaScript, Django, PostgreSQL, MySQL, Linux, Angular, Docker, AWS.\par
+
+\vspace{4pt}
+
+% ---------- Skills / Languages ----------
+\columnratio{0.44,0.27}
+\setlength{\columnsep}{0.3in}
+\begin{paracol}{3}
+\bottomheading{Hard Skills}
+{\itshape\raggedright\fontsize{8.3}{11.4}\selectfont
+Python, JavaScript, TypeScript, Rust, Bash, Linux, AWS (Lambda, RDS, S3, SQS, EKS), Terraform, Kubernetes, Docker, CI/CD, Observability, Django, FastAPI, Flask, PostgreSQL, ELT, MongoDB, Microservices, Server Driven UI, Event Driven Design, RabbitMQ, Celery, gRPC.\par}
+\switchcolumn
+\bottomheading{Soft Skills}
+{\itshape\raggedright\fontsize{8.3}{11.4}\selectfont
+Leads projects and mentors developers. Works directly with clients and product teams. Comfortable in high-demand environment\par}
+\switchcolumn
+\bottomheading{Languages}
+{\itshape\raggedright\fontsize{8.3}{11.4}\selectfont
+Spanish - Native\\[2pt]
+English - Fluent\\[2pt]
+{\upshape 汉语} - HSK1\par}
+\end{paracol}
+
+\end{document}
