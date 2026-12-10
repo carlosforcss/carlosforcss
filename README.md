@@ -3,7 +3,7 @@
 **Senior Backend Engineer** · Chihuahua, MX · [LinkedIn](https://www.linkedin.com/in/carlosdsanchezmoreno/)
 
 Backend engineer with 7+ years building distributed systems. I work mostly in Python, TypeScript and Rust.
-For the past two years I've shipped HIPAA- and GDPR-regulated features on a US healthcare platform serving millions of users.
+For the past three years I've shipped HIPAA- and GDPR-regulated features on a US healthcare platform serving millions of users.
 Before that I spent years deep in Mexican tax and accounting systems, from fiscal data pipelines to tax certificate issuance at national scale.
 
 ### Now
